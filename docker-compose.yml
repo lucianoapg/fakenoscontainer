@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  fakenos-olt:
+    build: .
+    container_name: fakenos-olt
+    ports:
+      - "6000:6000"   # map container's 6000 to host 6000
+    volumes:
+      - ./inventory.yaml:/app/inventory.yaml:ro
+    restart: unless-stopped

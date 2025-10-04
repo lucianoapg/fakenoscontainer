@@ -1,0 +1,6 @@
+hosts:
+  OLT1:
+    username: admin
+    password: admin
+    platform: huawei_smartax
+    port: 6000
